@@ -14,10 +14,9 @@
 
 Hello World! Welcome to my GitHub.
 
-I'm a Systems Analysis and Development student, 
-exploring the world of programming
-and discovering new ways to turn ideas into reality.
-Trying to make studying fun!
+I am studying Systems Analysis and Development, as well as studying cloud computing as a field of knowledge, focusing on AWS infrastructure and services fundamentals. 
+I am looking for an opportunity as a software developer where I can apply these learnings to contribute to creating accessible and responsive projects.
+With that, I will continue to develop.
 
 
 ## ✦ Technologies

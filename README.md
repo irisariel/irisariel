@@ -18,6 +18,8 @@ I am studying Systems Analysis and Development, as well as studying cloud comput
 I am looking for an opportunity as a software developer where I can apply these learnings to contribute to creating accessible and responsive projects.
 With that, I will continue to develop.
 
+Here will be my future projects!
+Feel free to explore.
 
 ## ✦ Technologies
 

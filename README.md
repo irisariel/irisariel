@@ -1,4 +1,6 @@
-
+<div align="center">
+    <img src="GIFS/banner.gif" width="300">
+</div>
 
 ## 🌻 About me
 

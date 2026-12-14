@@ -12,6 +12,8 @@ Welcome to my GitHub 🌻
 <div align="center">
     <img src="GIFS/banner2.gif" width="900">
 </div>
+<br><br>
+
 
 I am studying Systems Analysis and Development, as well as studying cloud computing as a field of knowledge, focusing on AWS infrastructure and services fundamentals. 
 I am looking for an opportunity as a software developer where I can apply these learnings to contribute to creating accessible and responsive projects.
@@ -19,6 +21,8 @@ With that, I will continue to develop.
 
 Here will be my future projects!
 Feel free to explore.
+<br><br>
+
 
 <div align="center">
     
@@ -37,20 +41,12 @@ Feel free to explore.
 ![GitHub](https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=D8B76A)
 
 </div>
+<br><br>
 
-<div align="center">
-
-✦ ─────────── 🌻 ─────────── ✦
-
-</div>
 
 <div align="center">
     <img src="GIFS/banner4.gif" width="900">
 </div>
-
-<div align="center">
-    
-☼ ─────────── ✦ ─────────── ☼
 
 </div>
 

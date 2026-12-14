@@ -1,13 +1,7 @@
 <div align="center">
-
-# 🌻 I am Íris Pereira
-
-### ADS Student | Beginner Developer
-
-*“Like a sunflower, always seeking the light.”*
-
-☼ ─────────── ✦ ─────────── ☼
-
+    <img src="banner_github_" width="300"><br>
+    <img src="banner_github__" width="300"><br>
+    <img src="banner_github_." width="300">
 </div>
 
 ## 🌻 About me

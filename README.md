@@ -1,8 +1,4 @@
-<div align="center">
-    <img src="banner_github_" width="300"><br>
-    <img src="banner_github__" width="300"><br>
-    <img src="banner_github_." width="300">
-</div>
+
 
 ## 🌻 About me
 

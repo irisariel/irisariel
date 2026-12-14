@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="GIFS/banner.gif" width="300">
+    <img src="GIFS/banner.gif" width="500">
 </div>
 
 ## 🌻 About me

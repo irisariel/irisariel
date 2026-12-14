@@ -1,4 +1,8 @@
-
+<div align="center">
+    <img src="gifs/gif1" width="300"><br>
+    <img src="gifs/gif2" width="300"><br>
+    <img src="gifs/gif3" width="300">
+</div>
 
 ## 🌻 About me
 

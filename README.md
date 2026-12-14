@@ -2,6 +2,8 @@
     <img src="GIFS/banner1.gif" width="900">
 </div>
 
+<div align="center">
+
 Welcome to my GitHub 🌻
 
 <div align="center">
@@ -16,7 +18,8 @@ Here will be my future projects!
 Feel free to explore.
 
 <div align="center">
-    <img src="GIFS/banner3.gif" width="900">
+    
+<img src="GIFS/banner3.gif" width="900">
 </div>
 
 <div align="center">
@@ -40,6 +43,8 @@ Feel free to explore.
     <img src="GIFS/banner4.gif" width="900">
 </div>
 
+<div align="center">
+    
 ☼ ─────────── ✦ ─────────── ☼
 
 </div>

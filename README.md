@@ -3,8 +3,11 @@
 </div>
 
 <div align="center">
+<br><br>
 
 Welcome to my GitHub 🌻
+<br><br>
+
 
 <div align="center">
     <img src="GIFS/banner2.gif" width="900">
@@ -21,6 +24,8 @@ Feel free to explore.
     
 <img src="GIFS/banner3.gif" width="900">
 </div>
+<br><br>
+
 
 <div align="center">
 
